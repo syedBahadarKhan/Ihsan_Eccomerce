@@ -1,0 +1,30 @@
+{
+  "name": "saudi-ecommerce-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-Ready Saudi Arabia Manual Dropshipping E-Commerce Platform",
+  "workspaces": [
+    "customer",
+    "admin",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "dev:customer": "npm --workspace=customer run dev",
+    "dev:admin": "npm --workspace=admin run dev",
+    "dev:backend": "npm --workspace=backend run dev",
+    "build:all": "npm run --workspaces build",
+    "lint:all": "npm run --workspaces lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md}\""
+  },
+  "keywords": [
+    "saudi-ecommerce",
+    "dropshipping",
+    "mern",
+    "typescript",
+    "riyadh",
+    "dammam"
+  ],
+  "author": "Saudi E-Commerce Engineering Team",
+  "license": "UNLICENSED"
+}

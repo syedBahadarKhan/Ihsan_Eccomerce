@@ -1,0 +1,1 @@
+export const ADMIN_PAGINATION_LIMIT = 20;

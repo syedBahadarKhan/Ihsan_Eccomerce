@@ -1,0 +1,1 @@
+export const WishlistWidget = () => null;
